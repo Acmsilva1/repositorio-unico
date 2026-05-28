@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+data/aplicacao/app.db
+api/node_modules/
+web/node_modules/
+web/node_modules/.vite/
+package-lock.json
