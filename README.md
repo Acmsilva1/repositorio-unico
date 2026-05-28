@@ -1,4 +1,4 @@
-# Repositório (unificado)
+# repositorio-unico
 
 Aplicação modular com hall de entrada e dois módulos:
 
